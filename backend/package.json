@@ -1,0 +1,28 @@
+{
+  "name": "smart-attendance-backend",
+  "version": "1.0.0",
+  "description": "REST API and Python process manager for the Smart Attendance System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "migrate": "node scripts/migrate.js",
+    "create-teacher": "node scripts/create-teacher.js",
+    "backup": "node scripts/backup-db.js",
+    "setup-env": "node scripts/setup-env.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.22.3"
+  }
+}

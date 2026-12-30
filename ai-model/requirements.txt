@@ -1,0 +1,5 @@
+# Python 3.10 recognition environment
+opencv-python==4.8.0.76
+face_recognition==1.2.3
+numpy==1.26.4
+requests>=2.31.0
